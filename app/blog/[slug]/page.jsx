@@ -21,7 +21,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Most homeowners have no idea how much water their sprinkler system uses until the water bill arrives. Knowing your numbers helps you avoid overwatering, protect your lawn, and cut waste.\n\nThis guide shares 6 ways to calculate your irrigation water usage, from a quick rule of thumb to a precise zone by zone method. Sprinklers and Lawns helps homeowners across Dallas Fort Worth understand and control their water use.`,
+        body: `Most homeowners have no idea how much water their sprinkler system uses until the water bill arrives. Knowing your numbers helps you avoid overwatering, protect your lawn, and cut waste.\n\nThis guide shares 6 ways to calculate your irrigation water usage, from a quick rule of thumb to a precise zone by zone method. Sprinklers and Lawns helps homeowners across Dallas/Ft. Worth understand and control their water use.`,
       },
       {
         heading: `Why It Pays to Know Your Sprinkler Water Usage`,
@@ -49,9 +49,14 @@ const posts = {
       },
       {
         heading: `Method 3: Check If You Are Watering Too Much or Too Little`,
-        body: `This method turns your water use into inches per week. In the Dallas Fort Worth area, local references recommend about 1 inch of water per week during peak summer heat. If your total goes above that at peak times, you are likely watering too much.\n\nYou need two facts about each zone: the head spacing and the precipitation rate for that spacing. Most systems use square spacing, where heads sit in a grid. Triangular spacing is the other common layout. The throw radius is printed on top of each nozzle, so you can read the nozzle size or measure the distance between heads. Then look up the precipitation rate on the manufacturer chart.\n\nNot every zone is perfect. One zone may mix 8, 10, 12 and 15 foot nozzles, and yards are rarely perfect rectangles, so treat the result as a smart estimate.\n\nExample using 15 foot square spacing and Rain Bird MPR fixed nozzles:`,
-        list: [`Published precipitation rate: 1.58 inches per hour`, `Per minute: 1.58 divided by 60 = about 0.026 inches per minute`, `15 minute run time: 15 x 0.026 = about 0.39 inches per cycle`, `Twice a day, 3 days a week: 0.39 x 6 = about 2.34 inches per week`],
-        listNote: `That is more than double the 1 inch guideline, so this zone is overwatering. Repeat the steps for every zone, using the chart that best matches the heads and spacing in each one.`,
+        body: `This method turns your water use into inches per week. In the DFW area, local references recommend about 1 inch of water per week during peak summer heat. If your total goes above that at peak times, you are likely watering too much.\n\nYou need two facts about each zone: the head spacing and the precipitation rate for that spacing. Most systems use square spacing, where heads sit in a grid. Triangular spacing is the other common layout. The throw radius is printed on top of each nozzle, so you can read the nozzle size or measure the distance between heads. Then look up the precipitation rate on the manufacturer chart.\n\nNot every zone is perfect. One zone may mix 8, 10, 12 and 15 foot nozzles, and yards are rarely perfect rectangles, so treat the result as a smart estimate.\n\nExample using 15 foot square spacing and Rain Bird MPR fixed nozzles. Assume this particular zone has full, half, and quarter circle spray patterns. Maintaining head to head spacing, the area this zone covers will maintain a 1.58 inches per hour precipitation rate with water pressure at 30 psi:`,
+        list: [`Published precipitation rate for 15 foot, 180 degree pattern nozzles: 1.58 inches per hour`, `Per minute: 1.58 divided by 60 = about 0.026 inches per minute`, `15 minute run time: 15 x 0.026 = about 0.39 inches per cycle`, `Twice a day, 3 days a week: 0.39 x 6 = about 2.34 inches per week`],
+        listNote: `This is more than double the 1 inch guideline, so this zone is overwatering. In short, reduce the run time to about half of 15 minutes to stay near the recommended 1 inch per week. The correct run time should be as follows:`,
+      },
+      {
+        heading: null,
+        list: [`7 minute run time: 7 x 0.026 = about 0.18 inches per cycle`, `Twice a day, 3 days a week: 0.18 x 6 = about 1.09 inches per week`],
+        listNote: `Repeat the steps for every zone, using the chart that best matches the heads and spacing being used.`,
       },
       {
         heading: `Method 4: The Tuna Can Test`,
@@ -61,9 +66,9 @@ const posts = {
       },
       {
         heading: `Method 5: Build a Schedule That Fits Your Soil`,
-        body: `Every zone should be sized for its own needs. Slope, soil, sun, shade, new or established plants, and the season all change how much water an area needs. This example is for a full sun, level area with heavy clay soil, which is common across North Texas.\n\nIn clay soil, water often starts to puddle after about 6 minutes of watering. Puddles do not mean your lawn has had enough. They mean water is arriving faster than the soil can absorb it. Using the same 15 foot square spacing and Rain Bird MPR nozzles (0.026 inches per minute):`,
-        list: [`6 minute run time: 0.156 inches per cycle x 6 cycles = about 0.94 inches per week (36 minutes of run time per zone)`, `7 minute run time: 0.182 inches per cycle x 6 cycles = about 1.09 inches per week (42 minutes of run time per zone)`],
-        listNote: `Both options land close to the ideal 1 inch per week. Short cycles let water soak in instead of running off.`,
+        body: `Every zone should be sized for its own needs. Slope, soil, sun, shade, new or established plants, and the season all change how much water an area needs. This example is for a full sun, level area with heavy clay soil, which is common across North Texas.\n\nIn clay soil, water often starts to puddle after about 6 minutes of watering. Visible puddles do not mean your lawn has had enough water. Puddles mean that water is being applied at a rate faster than the soil can absorb it. Using the same 15 foot square spacing and Rain Bird MPR nozzles (0.026 inches per minute):`,
+        list: [`At 6 minute run time: 6 min x 0.026 = 0.156 inches per cycle x 6 cycles = about 0.94 inches per week (36 minutes of run time per zone per week)`, `At 7 minute run time: 7 min x 0.026 = 0.182 inches per cycle x 6 cycles = about 1.09 inches per week (42 minutes of run time per zone per week)`],
+        listNote: `The recommended amount of about 1 inch per week applies at peak times, which occur during the hottest part of the summer. Both options land close to the ideal 1 inch per week. Short cycles let water soak in instead of running off.`,
       },
       {
         heading: `How to Space Your Start Times`,
@@ -90,7 +95,7 @@ const posts = {
         listNote: `We help homeowners understand their water use and turn that knowledge into real savings.`,
       },
     ],
-    ctaText: `Want to know exactly how much water your system uses?\n\nCall ${PHONE} to schedule a water usage and system evaluation in Dallas Fort Worth.\n\nSprinklers and Lawns helps you stop wasting water and keep your lawn healthy.`,
+    ctaText: `Want to know exactly how much water your system uses?\n\nCall ${PHONE} to schedule a water usage and system evaluation in DFW.\n\nSprinklers and Lawns helps you stop wasting water and keep your lawn healthy.`,
   },
 
   /* ── NEW BLOG 12 ── */
@@ -100,12 +105,12 @@ const posts = {
     readTime: `6 min read`,
     category: `System Maintenance`,
     image:    `https://images.unsplash.com/photo-1692369584496-3216a88f94c1?w=1200&q=85&fit=crop`,
-    excerpt:  `Is it time for a quick fix or a full upgrade? Learn the warning signs, typical repair costs in Dallas Fort Worth, and when replacing your sprinkler system saves money.`,
+    excerpt:  `Is it time for a quick fix or a full upgrade? Learn the warning signs, typical repair costs in Dallas/Ft. Worth, and when replacing your sprinkler system saves money.`,
     keywords: [`repair or replace sprinkler system`, `sprinkler repair cost Dallas Fort Worth`, `when to replace irrigation system`, `smart irrigation controller upgrade`, `sprinkler system upgrade North Texas`],
     sections: [
       {
         heading: null,
-        body: `A failing sprinkler system wastes water, raises your utility bills, and damages your lawn. Many Dallas Fort Worth homeowners keep paying for repairs on an aging system without realizing that replacement could save more over time.\n\nSprinklers and Lawns helps homeowners across North Texas decide between repair and replacement based on system condition, performance, and long term efficiency.`,
+        body: `A failing sprinkler system wastes water, raises your utility bills, and damages your lawn. Many DFW homeowners keep paying for repairs on an aging system without realizing that replacement could save more over time.\n\nSprinklers and Lawns helps homeowners across North Texas decide between repair and replacement based on system condition, performance, and long term efficiency.`,
       },
       {
         heading: `Why This Decision Matters`,
@@ -117,11 +122,11 @@ const posts = {
         heading: `Signs Your Sprinkler System Needs a Repair`,
         body: `Many problems can be fixed without replacing the whole system. Common repair situations include:`,
         list: [`One or two damaged sprinkler heads`, `Small pipe or valve leaks`, `Low pressure in a single zone`, `Uneven spray in isolated areas`, `Controller programming issues`, `Minor wiring concerns`],
-        listNote: `Systems under 10 years old with limited problems usually do well with targeted repairs. Typical sprinkler repairs in Dallas Fort Worth run from about $75 to $250, depending on labor, materials, and access to the system.`,
+        listNote: `Systems under 10 years old with limited problems usually do well with targeted repairs. Typical sprinkler repairs in DFW run from about $75 to $250 for materials, plus labor.`,
       },
       {
         heading: `Signs It May Be Time to Replace the System`,
-        body: `Some systems are too old or too inefficient to justify more repair bills. Replacement may be the better choice when:`,
+        body: `Some systems are too old or too inefficient to meet increased watering requirements, or they suffer from bad design or constant repair bills due to poor installation procedures and craftsmanship. The cost of a new installation for 4 to 5 zones starts around $5,500. This number varies based on the number of heads. Replacement may be the better choice when:`,
         list: [`The system is more than 15 years old`, `Underground leaks keep appearing`, `Repair costs keep climbing`, `The controller has no modern smart features`, `Several zones fail again and again`, `Water waste has become excessive`, `You are planning a landscape renovation`, `Your grass type or watering needs are changing`],
         listNote: `Older systems often struggle to meet modern water efficiency standards.`,
       },
@@ -162,7 +167,7 @@ const posts = {
         listNote: `We give honest recommendations designed to improve performance, reduce waste, and protect your landscape investment.`,
       },
     ],
-    ctaText: `Not sure whether your sprinkler system needs a repair or a replacement?\n\nCall ${PHONE} to schedule a professional irrigation system evaluation in Dallas Fort Worth.\n\nSprinklers and Lawns gives honest advice that saves water and protects your lawn.`,
+    ctaText: `Not sure whether your sprinkler system needs a repair or a replacement?\n\nCall ${PHONE} to schedule a professional irrigation system evaluation in Dallas/Ft. Worth.\n\nSprinklers and Lawns gives honest advice that saves water and protects your lawn.`,
   },
 
   /* ── NEW BLOG 11 ── */
@@ -182,7 +187,7 @@ const posts = {
       {
         heading: `Start Each Season With an Inspection`,
         body: `Begin every spring or summer with a full check of your system:`,
-        list: [`Inspect heads for clogs, cracks, or misalignment`, `Look for leaks around valves, pipes, and connections`, `Check for broken risers, stuck nozzles, or heads that will not retract`, `Run every zone to confirm full, even coverage`],
+        list: [`Inspect heads for clogs, cracks, or misalignment`, `Look for leaks around valves, pipes, and connections`, `Check for broken risers, clogged nozzles, or heads that will not retract back into the head`, `Run every zone to confirm full, even coverage`],
         listNote: `Tip: A head that sprays a sidewalk or driveway wastes water and may violate city code. Many Texas cities have updated their irrigation rules since the early 2000s and can issue fines for noncompliance.`,
       },
       {
@@ -195,13 +200,18 @@ const posts = {
         heading: `Update Your Schedule as Shade and Seasons Change`,
         body: `As trees and plants grow, shade can reduce the water some zones need while sunny spots need more. Revisit your schedule when you notice:`,
         list: [`More shade from trees or new structures`, `New flower beds or plantings`, `Lawn renovations or turf replacement`],
-        listNote: `Efficiency tip: A rain sensor or smart irrigation controller stops watering during and after rain. This saves water and reduces disease caused by overly wet soil.`,
+        listNote: `Efficiency tip: A rain sensor or smart irrigation controller stops watering during and after rain. This saves water and reduces disease caused by overly wet soil. There are 2 types of rain sensor: wireless and hard-wired. The wireless type is the most common today. Keep in mind that the power source (battery) needs to be replaced on a regular basis, or the sensor will not do its job.`,
       },
       {
         heading: `Winterizing Your System`,
-        body: `If you live where freezing temperatures happen, winterizing protects your system. Failing to prepare can lead to cracked pipes, damaged valves, and costly spring repairs. A typical winterizing routine includes:`,
-        list: [`Shutting off the irrigation water supply at the main valve`, `Blowing out the lines with an air compressor to remove standing water`, `Draining backflow preventers, valves, and heads`, `Using weatherproof controllers and sensors when they are installed outdoors`],
-        listNote: `Even in milder winters, run each zone manually once in a while. Valves that sit closed under pressure for months can stick when you start the system again.`,
+        body: `If you live where freezing temperatures happen often and last a long time, winterizing protects your system. Failing to prepare can lead to cracked pipes, damaged valves, and costly spring repairs. In the northern US, a typical winterizing routine includes:`,
+        list: [`Shutting off the irrigation water supply at the main valve`, `Blowing out the lines with a high volume air compressor to remove standing water`],
+        listNote: `In the southern US, where freezing temperatures occur periodically and last for a short time, winterizing looks different:`,
+      },
+      {
+        heading: null,
+        list: [`Draining water through a drain valve to keep backflow preventers, valves, and heads from freezing`, `Using weatherproof controllers and sensors when they are installed outdoors`],
+        listNote: `In the North Texas area, it is recommended to run the system at least once a month as a preventive measure. This means the water needs to be turned on and back off as freezing weather approaches. The preventive measure consists of the following: start a manual cycle and run water through each zone briefly (5 to 10 seconds). This needs to occur at least once a month.\n\nThe objective is to make sure the diaphragm does not stick within the valve. This is especially true for older systems installed 15 to 20 years ago. Valves that sit closed under pressure for months can stick and be damaged when the system is operated in the spring.`,
       },
       {
         heading: `Common Mistakes to Avoid`,
@@ -228,7 +238,7 @@ const posts = {
         listNote: `A healthy system means a healthy lawn, and we help you keep both in top shape.`,
       },
     ],
-    ctaText: `Ready for a seasonal sprinkler checkup?\n\nCall ${PHONE} to schedule seasonal irrigation maintenance in Dallas Fort Worth.\n\nSprinklers and Lawns helps you save water, avoid fines, and keep your lawn green.`,
+    ctaText: `Ready for a seasonal sprinkler checkup?\n\nCall ${PHONE} to schedule seasonal irrigation maintenance in DFW.\n\nSprinklers and Lawns helps you save water, avoid fines, and keep your lawn green.`,
   },
 
   /* ── NEW BLOG 10 ── */
@@ -243,13 +253,13 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Watering sounds simple, but it is one of the biggest lawn care puzzles in Texas. Too much water wastes money, feeds fungus, and keeps roots shallow. Too little leaves dry patches and thin, stressed grass.\n\nThe secret is matching your watering to your grass type and the season. This guide covers cool season and warm season grasses, so you can water efficiently and grow a stronger lawn. Sprinklers and Lawns helps homeowners across Dallas Fort Worth build smart watering plans.`,
+        body: `Watering sounds simple, but it is one of the biggest lawn care puzzles in Texas. Too much water wastes money, feeds fungus, and keeps roots shallow. Too little leaves dry patches and thin, stressed grass.\n\nThe secret is matching your watering to your grass type and the season. This guide covers cool season and warm season grasses, so you can water efficiently and grow a stronger lawn. Sprinklers and Lawns helps homeowners across Dallas/Ft. Worth build smart watering plans.`,
       },
       {
         heading: `3 Watering Rules for Every Lawn`,
         subsections: [
-          { sub: `Water Deeply and Less Often`, items: [`Aim to moisten the soil 6 to 8 inches deep`, `Deep watering builds deep roots`, `Frequent shallow watering keeps roots near the surface and makes grass weaker in drought`] },
-          { sub: `Water Early in the Morning`, items: [`The best window is between 5 AM and 10 AM`, `Evening watering leaves grass wet overnight, which invites disease and fungus`] },
+          { sub: `Water Deeply and Less Often`, items: [`Aim to moisten the soil 6 to 8 inches deep. On days when watering is allowed, water multiple times that day, allowing time to pass between each watering and avoiding puddles (an overwatering condition)`, `Deep watering builds deep roots`, `Frequent shallow watering keeps roots near the surface and makes grass weaker in drought. This occurs when watering happens every day. After each thorough day of watering, allow days to pass. This approach dries the surface of the soil and makes the roots grow deeper, following the moisture`] },
+          { sub: `Water Early in the Morning`, items: [`The best window is between 5 AM and 10 AM`, `Watering in the late afternoon allows time for the grass leaves to dry, while evening watering leaves grass wet overnight, which invites disease and fungus`] },
           { sub: `Adjust for Rainfall`, items: [`Use a rain gauge or a smart controller to track rain`, `About 1 inch of rain in a week usually means you can skip irrigation`] },
         ],
       },
@@ -267,7 +277,7 @@ const posts = {
         body: `Common types include Bermuda, Zoysia, and St Augustine. These grasses love summer heat and go dormant in winter.`,
         subsections: [
           { sub: `Spring`, items: [`Start with light watering once soil temperature reaches about 65°F`, `Increase as new leaves appear`, `One to two sessions per week is usually enough early in the season`] },
-          { sub: `Summer`, items: [`Water 2 to 3 times per week`, `Apply about 1 to 1.25 inches in total`, `St Augustine has broad blades and needs extra water in extreme heat`] },
+          { sub: `Summer`, items: [`Water 4 times per week: 1.58 in/hr ÷ 60 = 0.026 x 7 minutes x 2 times per day x 2 days (4 times per week) = 0.73 inches of water per week`, `Water 6 times per week: 1.58 in/hr ÷ 60 = 0.026 x 7 minutes x 2 times per day x 3 days (6 times per week) = 1.1 inches of water per week`, `This should be a gradual progression from late spring to the end of summer`, `Apply about 1 inch of water per week in total`, `St Augustine has broad blades and needs extra water in extreme heat due to the greater evapotranspiration that occurs`] },
           { sub: `Fall`, items: [`Cut back to about once a week and watch how the lawn responds`, `Fall is a great time to fertilize, and steady watering helps grass absorb nutrients`] },
           { sub: `Winter`, items: [`Dormant grass needs very little water`, `Water only if you go 3 to 4 weeks without rain, to keep roots healthy`] },
         ],
@@ -290,7 +300,7 @@ const posts = {
         listNote: `We help homeowners water with confidence in every season.`,
       },
     ],
-    ctaText: `Want a watering schedule built for your lawn?\n\nCall ${PHONE} to schedule an irrigation and lawn watering evaluation in Dallas Fort Worth.\n\nSprinklers and Lawns helps you save water and grow a healthier lawn.`,
+    ctaText: `Want a watering schedule built for your lawn?\n\nCall ${PHONE} to schedule an irrigation and lawn watering evaluation in DFW.\n\nSprinklers and Lawns helps you save water and grow a healthier lawn.`,
   },
 
   /* ── NEW BLOG 9 ── */
@@ -305,7 +315,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Ever wonder why one part of your lawn looks lush while another stays dry or soggy? The answer often comes down to your sprinkler zones. Many new homeowners do not realize that sprinkler systems are split into zones for a very good reason: every section of your yard has different watering needs.\n\nSoil type, slope, sun exposure, and grass variety all change how much water an area needs. A properly zoned system delivers the right amount of water to the right place, which saves time, money, and gallons. This guide explains how zones work and why they matter for Texas lawns. Sprinklers and Lawns helps homeowners across Dallas Fort Worth get their zones right.`,
+        body: `Ever wonder why one part of your lawn looks lush while another stays dry or soggy? The answer often comes down to your sprinkler zones. Many new homeowners do not realize that sprinkler systems are split into zones for a very good reason: every section of your yard has different watering needs.\n\nSoil type, slope, sun exposure, and grass variety all change how much water an area needs. A properly zoned system delivers the right amount of water to the right place, which saves time, money, and gallons. This guide explains how zones work and why they matter for Texas lawns. Sprinklers and Lawns helps homeowners across Dallas/Ft. Worth get their zones right.`,
       },
       {
         heading: `What Is a Sprinkler Zone?`,
@@ -315,7 +325,7 @@ const posts = {
       },
       {
         heading: `How Many Zones Does a Texas Home Have?`,
-        body: `Most Texas homes have anywhere from 3 to 10 or more zones, and 6 to 8 is common. The number depends on yard size, the size of the water meter, water pressure, and how complex the landscape is.\n\nYards with larger meters and higher pressure can run 20 to 40 heads on a single zone, which means fewer zones overall. That is why no two yards are designed exactly alike.`,
+        body: `Most average size Texas homes have anywhere from 6 to 10 zones, and the most common is about 8. The number of zones depends on several variables: yard size, the size of the water meter, water pressure, and the complexity of the landscape.\n\nYards with larger meters and higher pressure can run 20 to 40 heads on a single zone, which means fewer zones overall. That is why no two yards are designed exactly alike. In short, the number of heads needed for each design will be the same; the difference comes from these variables.`,
       },
       {
         heading: `How Zones Are Designed`,
@@ -327,7 +337,7 @@ const posts = {
           { sub: `Sunlight Exposure`, items: [`Full sun zones need more water than shaded zones`] },
           { sub: `Soil Drainage`, items: [`Clay heavy Texas soil needs slower, more controlled watering to prevent runoff`] },
         ],
-        listNote: `Each zone is mapped to cover its area fully without crossing into an area with different needs. When one zone waters two areas with different requirements, one side ends up too wet or the other too dry. You may also notice your system running in cycles, with each zone turning on one at a time. That is normal, and it is how the design is meant to work.`,
+        listNote: `Each zone is mapped to fully cover an area of the landscape without overlapping areas that have different watering requirements. When one zone waters two areas with different watering requirements, one area ends up too wet or too dry.\n\nEach start time initiates a program for all zones identified on that program, with each zone operating one at a time. That is normal, and it is how the design is meant to work.`,
       },
       {
         heading: `Why Sprinkler Zones Matter`,
@@ -355,7 +365,7 @@ const posts = {
         listNote: `A well zoned sprinkler system is a long term investment in your curb appeal and water savings.`,
       },
     ],
-    ctaText: `Seeing dry patches next to soggy spots?\n\nCall ${PHONE} to schedule a sprinkler zone evaluation in Dallas Fort Worth.\n\nSprinklers and Lawns helps you balance your zones for a greener, healthier yard.`,
+    ctaText: `Seeing dry patches next to soggy spots?\n\nCall ${PHONE} to schedule a sprinkler zone evaluation in DFW.\n\nSprinklers and Lawns helps you balance your zones for a greener, healthier yard.`,
   },
 
   /* ── NEW BLOG 8 ── */
@@ -370,7 +380,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `How much water does my lawn need, and how often should I water? Every homeowner asks it. There is no single formula that fits every yard, but there is a simple rule of thumb that works well across North Texas.\n\nThis guide explains the 4 main sprinkler types, a temperature based watering guide, and an easy winter habit that protects your valves. Sprinklers and Lawns helps homeowners across Dallas Fort Worth water smarter.`,
+        body: `How much water does my lawn need, and how often should I water? Every homeowner asks it. There is no single formula that fits every yard, but there is a simple rule of thumb that works well across North Texas.\n\nThis guide explains the 4 main sprinkler types, a temperature based watering guide, and an easy winter habit that protects your valves. Sprinklers and Lawns helps homeowners across Dallas/Ft. Worth water smarter.`,
       },
       {
         heading: `The 4 Types of Sprinkler Watering Methods`,
@@ -408,7 +418,7 @@ const posts = {
         listNote: `We help homeowners water the right amount, at the right time, all year long.`,
       },
     ],
-    ctaText: `Want to know if your lawn is getting the right amount of water?\n\nCall ${PHONE} to schedule an irrigation system review in Dallas Fort Worth.\n\nSprinklers and Lawns helps you water smarter and keep your system running for years.`,
+    ctaText: `Want to know if your lawn is getting the right amount of water?\n\nCall ${PHONE} to schedule an irrigation system review in DFW.\n\nSprinklers and Lawns helps you water smarter and keep your system running for years.`,
   },
 
 
@@ -423,7 +433,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Backflow prevention protects your drinking water. It also keeps your irrigation system compliant with local codes. Many homeowners overlook this part of the system. It is not visible like a lawn or landscape. But it plays a critical role in protecting your home and the public water supply. Sprinklers and Lawns provides backflow prevention services across Dallas Fort Worth to keep your system safe and compliant.`,
+        body: `Backflow prevention protects your drinking water. It also keeps your irrigation system compliant with local codes. Many homeowners overlook this part of the system. It is not visible like a lawn or landscape. But it plays a critical role in protecting your home and the public water supply. Sprinklers and Lawns provides backflow prevention services across Dallas/Ft. Worth to keep your system safe and compliant.`,
       },
       {
         heading: 'What Backflow Is and Why It Matters',
@@ -479,7 +489,7 @@ const posts = {
         listNote: 'We focus on protecting your water supply and keeping your system compliant.',
       },
     ],
-    ctaText: `Not sure if your system meets local code?\n\nCall ${PHONE} to schedule a backflow inspection in Dallas Fort Worth.\n\nSprinklers and Lawns helps protect your water supply and keep your irrigation system compliant.`,
+    ctaText: `Not sure if your system meets local code?\n\nCall ${PHONE} to schedule a backflow inspection in DFW.\n\nSprinklers and Lawns helps protect your water supply and keep your irrigation system compliant.`,
   },
 
   /* ── BLOG 2 ── */
@@ -493,7 +503,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Lawn care in Texas is not simple. Heat, clay soil, and fast growing grass make it harder to maintain a healthy lawn. Using the wrong equipment makes the job even more difficult. Sprinklers and Lawns helps homeowners across Dallas Fort Worth understand which lawn care equipment works best for local conditions.`,
+        body: `Lawn care in Texas is not simple. Heat, clay soil, and fast growing grass make it harder to maintain a healthy lawn. Using the wrong equipment makes the job even more difficult. Sprinklers and Lawns helps homeowners across Dallas/Ft. Worth understand which lawn care equipment works best for local conditions.`,
       },
       {
         heading: 'Why Equipment Selection Matters',
@@ -545,7 +555,7 @@ const posts = {
           { sub:'Manual Aerators', items:['Work for small areas','Used for light compaction'] },
           { sub:'Core Aerators',   items:['Best for large lawns','Remove soil plugs','Improve airflow and water absorption'] },
         ],
-        listNote: 'Aeration is important for clay soil conditions in Dallas Fort Worth.',
+        listNote: 'Aeration is important for clay soil conditions in Dallas/Ft. Worth.',
       },
       {
         heading: 'Basic Lawn Tools Every Homeowner Needs',
@@ -563,7 +573,7 @@ const posts = {
         listNote: 'We help homeowners maintain strong and healthy lawns with the right tools and approach.',
       },
     ],
-    ctaText: `Not sure which equipment your lawn needs?\n\nCall ${PHONE} to schedule a lawn care consultation in Dallas Fort Worth.\n\nSprinklers and Lawns helps you choose the right tools for better lawn performance.`,
+    ctaText: `Not sure which equipment your lawn needs?\n\nCall ${PHONE} to schedule a lawn care consultation in DFW.\n\nSprinklers and Lawns helps you choose the right tools for better lawn performance.`,
   },
 
   /* ── BLOG 3 ── */
@@ -577,7 +587,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Irrigation systems do not fail overnight. Small issues develop over time. Soil movement, weather changes, and system age all affect performance. These problems lead to uneven watering, dry spots, and water waste.\n\nSprinklers and Lawns helps property owners across Dallas Fort Worth identify irrigation issues early and fix them before they become costly repairs.`,
+        body: `Irrigation systems do not fail overnight. Small issues develop over time. Soil movement, weather changes, and system age all affect performance. These problems lead to uneven watering, dry spots, and water waste.\n\nSprinklers and Lawns helps property owners across Dallas/Ft. Worth identify irrigation issues early and fix them before they become costly repairs.`,
       },
       {
         heading: 'Why Irrigation Problems Occur',
@@ -632,7 +642,7 @@ const posts = {
         listNote: 'We focus on fixing the problem correctly and improving system performance.',
       },
     ],
-    ctaText: `Noticing dry spots, leaks, or uneven watering?\n\nCall ${PHONE} to schedule an irrigation system inspection in Dallas Fort Worth.\n\nSprinklers and Lawns helps identify issues early and restore proper system performance.`,
+    ctaText: `Noticing dry spots, leaks, or uneven watering?\n\nCall ${PHONE} to schedule an irrigation system inspection in DFW.\n\nSprinklers and Lawns helps identify issues early and restore proper system performance.`,
   },
 
   /* ── BLOG 4 ── */
@@ -646,7 +656,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Soil compaction is one of the most common problems in Texas lawns. When soil becomes dense, grass roots struggle to grow. Water does not absorb properly. Nutrients stay on the surface. Over time, the lawn becomes thin, patchy, and weak.\n\nSprinklers and Lawns provides professional lawn aeration services across Dallas Fort Worth to restore soil structure and improve lawn health.`,
+        body: `Soil compaction is one of the most common problems in Texas lawns. When soil becomes dense, grass roots struggle to grow. Water does not absorb properly. Nutrients stay on the surface. Over time, the lawn becomes thin, patchy, and weak.\n\nSprinklers and Lawns provides professional lawn aeration services across Dallas/Ft. Worth to restore soil structure and improve lawn health.`,
       },
       {
         heading: 'What Lawn Aeration Does',
@@ -663,7 +673,7 @@ const posts = {
       },
       {
         heading: 'Why Aeration Is Important in North Texas',
-        body: `Soil conditions in Dallas Fort Worth create ongoing stress on lawns.`,
+        body: `Soil conditions in Dallas/Ft. Worth create ongoing stress on lawns.`,
         list: ['Clay soil holds water and compacts easily','Heat dries out shallow roots','Foot traffic and mowing increase soil density'],
         listNote: 'Aeration helps correct these issues. It improves water absorption and reduces runoff. It allows nutrients to reach deeper into the soil. It supports stronger root systems that handle heat and drought better.',
       },
@@ -699,7 +709,7 @@ const posts = {
         listNote: 'We focus on improving soil structure and helping your lawn recover and grow stronger.',
       },
     ],
-    ctaText: `If your lawn shows signs of compaction or poor growth, aeration can help restore its health.\n\nCall ${PHONE} to schedule lawn aeration service in Dallas Fort Worth.\n\nSprinklers and Lawns helps improve soil conditions and support stronger, healthier lawns.`,
+    ctaText: `If your lawn shows signs of compaction or poor growth, aeration can help restore its health.\n\nCall ${PHONE} to schedule lawn aeration service in DFW.\n\nSprinklers and Lawns helps improve soil conditions and support stronger, healthier lawns.`,
   },
 
   /* ── BLOG 5 ── */
@@ -713,7 +723,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Fertilizer is not one size fits all. Each grass type in Texas requires a different nutrient plan. Using the wrong fertilizer leads to weak growth, poor color, and wasted money. Sprinklers and Lawns provides lawn fertilization guidance across Dallas Fort Worth based on grass type, season, and soil conditions.`,
+        body: `Fertilizer is not one size fits all. Each grass type in Texas requires a different nutrient plan. Using the wrong fertilizer leads to weak growth, poor color, and wasted money. Sprinklers and Lawns provides lawn fertilization guidance across Dallas/Ft. Worth based on grass type, season, and soil conditions.`,
       },
       {
         heading: 'Why Grass Type Matters',
@@ -762,7 +772,7 @@ const posts = {
         listNote: 'We help homeowners maintain strong and healthy lawns throughout the year.',
       },
     ],
-    ctaText: `Not sure which fertilizer your lawn needs?\n\nCall ${PHONE} to schedule lawn fertilization service in Dallas Fort Worth.\n\nSprinklers and Lawns helps match the right nutrients to your lawn for better growth and stronger results.`,
+    ctaText: `Not sure which fertilizer your lawn needs?\n\nCall ${PHONE} to schedule lawn fertilization service in DFW.\n\nSprinklers and Lawns helps match the right nutrients to your lawn for better growth and stronger results.`,
   },
 
   /* ── BLOG 6 ── */
@@ -832,7 +842,7 @@ const posts = {
         body: `Sprinklers and Lawns understands the importance of proper soil chemistry, irrigation balance, and nutrient management for healthy plant growth. Years of experience working with irrigation systems, soil conditions, and landscape management across North Texas allows the team to identify pH related problems before they become costly plant losses.\n\nServices focus on long term plant health, efficient water usage, and proper growing conditions for both residential and specialty landscape applications.`,
       },
     ],
-    ctaText: `Unhealthy plants, yellowing leaves, or poor growth may be signs of improper pH balance or irrigation problems.\n\nCall ${PHONE} to schedule a professional evaluation for your irrigation system, soil conditions, and plant health requirements in Dallas Fort Worth.`,
+    ctaText: `Unhealthy plants, yellowing leaves, or poor growth may be signs of improper pH balance or irrigation problems.\n\nCall ${PHONE} to schedule a professional evaluation for your irrigation system, soil conditions, and plant health requirements in Dallas/Ft. Worth.`,
   },
 
   /* ── BLOG 7 ── */
@@ -846,7 +856,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Healthy grass starts below the surface. Many lawn problems in Texas are caused by poor soil conditions, not bad grass. Compacted soil, nutrient deficiencies, and incorrect pH levels can weaken lawns and limit growth. A soil test helps identify these problems before they become expensive to fix.\n\nSprinklers and Lawns helps homeowners across Dallas Fort Worth understand their soil conditions and make informed lawn care decisions.`,
+        body: `Healthy grass starts below the surface. Many lawn problems in Texas are caused by poor soil conditions, not bad grass. Compacted soil, nutrient deficiencies, and incorrect pH levels can weaken lawns and limit growth. A soil test helps identify these problems before they become expensive to fix.\n\nSprinklers and Lawns helps homeowners across Dallas/Ft. Worth understand their soil conditions and make informed lawn care decisions.`,
       },
       {
         heading: 'Why Soil Testing Matters',
@@ -905,7 +915,7 @@ const posts = {
         listNote: 'Our goal is to help homeowners create stronger and healthier lawns through proper soil and irrigation management.',
       },
     ],
-    ctaText: `Not sure what your lawn needs?\n\nCall ${PHONE} to schedule a professional lawn and irrigation evaluation in Dallas Fort Worth.\n\nSprinklers and Lawns helps homeowners build healthier lawns from the ground up.`,
+    ctaText: `Not sure what your lawn needs?\n\nCall ${PHONE} to schedule a professional lawn and irrigation evaluation in DFW.\n\nSprinklers and Lawns helps homeowners build healthier lawns from the ground up.`,
   },
 };
 
@@ -1062,7 +1072,7 @@ export default function BlogPostPage({ params }) {
                   Sprinklers and Lawns serves homeowners throughout Dallas County, Tarrant County, Denton County, and Rockwall County, including:
                 </p>
                 <div style={{ display:'flex', flexWrap:'wrap', gap:'7px' }}>
-                  {['Plano','Frisco','McKinney','Allen','Flower Mound','Lewisville','Richardson','Garland','Irving','Carrollton'].map(c => (
+                  {['Plano','Frisco','McKinney','Allen','Flower Mound','Lewisville','Richardson','Garland','Irving','Carrollton','Anna','Melissa','Princeton'].map(c => (
                     <span key={c} style={{ background:'white', border:'1px solid var(--green-light)', color:'var(--green-dark)', padding:'4px 12px', borderRadius:'20px', fontSize:'13px', fontWeight:500 }}>{c}</span>
                   ))}
                 </div>
@@ -1085,7 +1095,7 @@ export default function BlogPostPage({ params }) {
                 <div>
                   <div style={{ fontFamily:'var(--sans)', fontSize:'14px', fontWeight:700, color:'var(--green-dark)', marginBottom:'4px' }}>Joe Davis, Sprinklers and Lawns</div>
                   <div style={{ fontSize:'14px', color:'var(--text-muted)', lineHeight:1.65 }}>
-                    Joe Davis earned a Bachelor of Science in Horticulture from Texas A&M University in 1989. He has provided professional irrigation services across Dallas-Fort Worth for over 25 years. License #8146.
+                    Joe Davis earned a Bachelor of Science in Horticulture from Texas A&M University in 1989. He has provided professional irrigation services across Dallas/Ft. Worth for over 25 years. License #8146.
                   </div>
                 </div>
               </div>
@@ -1144,7 +1154,7 @@ export default function BlogPostPage({ params }) {
       <section className="cta-section">
         <div className="container" style={{ position:'relative', zIndex:2 }}>
           <h2 style={{ fontFamily:'var(--serif)', fontSize:'clamp(26px,4vw,40px)', fontWeight:400, color:'white', marginBottom:'14px' }}>
-            Need Irrigation Service in <em style={{ color:'var(--green-light)' }}>Dallas-Fort Worth?</em>
+            Need Irrigation Service in <em style={{ color:'var(--green-light)' }}>Dallas/Ft. Worth?</em>
           </h2>
           <p style={{ fontSize:'17px', color:'rgba(255,255,255,.72)', maxWidth:'500px', margin:'0 auto 32px', lineHeight:1.75 }}>
             Call {PHONE} to schedule professional irrigation service. Licensed. 1-year warranty. Same-day service available.
