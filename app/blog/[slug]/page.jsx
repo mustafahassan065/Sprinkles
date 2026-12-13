@@ -384,14 +384,14 @@ const posts = {
       },
       {
         heading: `The 4 Types of Sprinkler Watering Methods`,
-        body: `Most irrigation systems use one or more of these. Each one applies water at a different speed, called its precipitation rate.`,
+        body: `Most irrigation systems use one or more of these. Each one applies water at various amounts, called its precipitation rate. Manufacturer charts list these in 2 forms: gallons per minute or inches per hour.`,
         subsections: [
           { sub: `Fixed Sprays`, items: [`Cover smaller areas at close range`, `Apply water quickly, so run times are shorter`] },
           { sub: `Rotors`, items: [`Cover larger lawn areas`, `Apply water more slowly, so run times are longer`] },
           { sub: `Multistream Nozzles`, items: [`Use several thin streams that soak in slowly`, `Help reduce runoff on clay soil and slopes`] },
-          { sub: `Dripline`, items: [`Delivers water slowly right at the roots`, `Works well for flower beds, shrubs, and foundations`] },
+          { sub: `Dripline`, items: [`Delivers water slowly (gallons per hour) right at the roots`, `Works well for flower beds, shrubs, and foundations`] },
         ],
-        listNote: `Because each type applies water at a different rate, zones should not all share the same run time.`,
+        listNote: `Because each type of head or emitter applies water at various amounts (precipitation rate), zones should not all be treated the same way (share the same run time).`,
       },
       {
         heading: `The Temperature Rule of Thumb`,
@@ -401,7 +401,7 @@ const posts = {
       },
       {
         heading: `Winter Care for Your Sprinkler Valves`,
-        body: `In winter, run each zone manually at least once. This simple step is preventive maintenance, and it helps extend the life of your valves.\n\nMany homeowners turn the controller off for the season. That may be fine for newer systems, but it is risky for older ones. Valves that stay closed under pressure for 5 to 8 months can stick when you turn the system back on. A short manual start of each zone keeps them moving.`,
+        body: `In winter months, run each zone manually at least once a month during pleasant weather. This simple step is preventive maintenance, and it helps extend the life of your valves. The objective is to run water through your valves, not to water the landscape. This is especially important for irrigation systems that were installed 15 to 20 years ago.\n\nMany homeowners turn the controller off for the season. That may be fine for newer systems, but it is risky for older ones. Valves that stay closed under pressure for 5 to 8 months can stick when you turn the system back on. A short manual start of each zone keeps them moving.`,
       },
       {
         heading: `Ways to Reduce Controller Run Time`,
@@ -437,7 +437,7 @@ const posts = {
       },
       {
         heading: 'What Backflow Is and Why It Matters',
-        body: `Backflow occurs when water flows in the wrong direction. Instead of clean water moving into your irrigation system, contaminated water can move back into your home's water supply.`,
+        body: `Backflow occurs when water flows in the wrong direction into the potable (drinking) water supply. The water supplied to the irrigation system is clean and safe, the same water used for your house. A backflow situation occurs when contaminated water is mixed with clean water. Any contaminated water that enters the irrigation system, most likely through the heads, can move back into your home's water supply if there is no backflow device. The most common contaminants from the landscape are:`,
         list: ['Fertilizers','Bacteria','Chemicals','Dirty water from irrigation lines'],
         listNote: 'This creates a serious health risk.',
       },
@@ -593,7 +593,7 @@ const posts = {
         heading: 'Why Irrigation Problems Occur',
         body: `Irrigation systems work under changing conditions.`,
         list: ['Soil shifts over time','Weather changes stress the system','Landscaping is modified','Components wear out'],
-        listNote: 'Even a well installed system can lose efficiency if not checked regularly.',
+        listNote: 'Even a well designed and installed system can lose efficiency if not checked regularly.',
       },
       {
         heading: 'Common Irrigation Issues',
@@ -690,7 +690,7 @@ const posts = {
       {
         heading: 'How Lawn Aeration Is Performed',
         body: `A proper aeration process includes:`,
-        list: ['Watering the lawn before service to soften the soil','Using core aeration equipment to remove soil plugs','Passing over the lawn for full coverage','Leaving plugs on the surface to break down naturally'],
+        list: ['Watering the lawn before service to soften the soil','Using core aeration equipment to remove soil plugs','Passing over the lawn for full coverage','In most cases, plugs are left on the surface to break down naturally. In the best cases, plugs are gathered to keep them from hardening and becoming a nuisance','Top dressing is highly recommended. Top dressing is when the cores (the voids in the ground) are filled with a soil amendment that helps the process'],
         listNote: 'After aeration, the lawn absorbs water and nutrients more effectively.',
       },
       {
@@ -733,31 +733,31 @@ const posts = {
       },
       {
         heading: 'Bermuda Grass Fertilization',
-        body: `Bermuda grass grows fast and needs regular feeding.\n\nRecommended Fertilizer: High nitrogen blend such as 16 4 8\nBest Timing: Late spring through early fall\nApplication Guidance: Apply every 6 to 8 weeks`,
+        body: `Bermuda grass grows fast and needs regular feeding.\n\nRecommended Fertilizer: High nitrogen blend such as 16-4-8\nBest Timing: Late spring through early fall\nApplication Guidance: Apply every 6 to 8 weeks and reduce the amount of nitrogen in the fall, especially late fall`,
         list: ['Use slow release fertilizer','Water deeply after application'],
         listNote: 'Bermuda responds well to nitrogen. Proper feeding creates a dense and durable lawn.',
       },
       {
         heading: 'St Augustine Grass Fertilization',
-        body: `St Augustine requires controlled feeding.\n\nRecommended Fertilizer: Moderate nitrogen with higher potassium such as 15 0 15\nBest Timing: Early spring and mid summer`,
+        body: `St Augustine requires controlled feeding.\n\nRecommended Fertilizer: Moderate nitrogen with higher potassium such as 15-0-15\nBest Timing: Early spring and mid summer`,
         list: ['Use slow release products','Water after application','Avoid feeding during dormancy'],
         listNote: 'Too much nitrogen can damage this grass. Balanced feeding helps it handle heat and stress.',
       },
       {
         heading: 'Zoysia Grass Fertilization',
-        body: `Zoysia grows slowly and needs balanced nutrients.\n\nRecommended Fertilizer: Balanced blend such as 10 10 10 or 15 5 10\nBest Timing: Spring and early fall`,
+        body: `Zoysia grows slowly and needs balanced nutrients.\n\nRecommended Fertilizer: Balanced blend such as 10-10-10 or 15-5-10\nBest Timing: Spring and early fall`,
         list: ['Fertilize during active growth','Avoid feeding during extreme heat','Use moderate nitrogen levels'],
         listNote: 'Too much nitrogen can create thatch buildup. Balanced feeding supports steady growth.',
       },
       {
         heading: 'Fescue Grass Fertilization',
-        body: `Fescue performs best in cooler conditions.\n\nRecommended Fertilizer: Higher nitrogen and phosphorus such as 20 10 10\nBest Timing: Fall and early spring`,
+        body: `Fescue performs best in cooler conditions.\n\nRecommended Fertilizer: Higher nitrogen and phosphorus such as 20-10-10\nBest Timing: Fall and early spring`,
         list: ['Apply before winter and again in early spring','Avoid fertilizing in summer heat','Water after application'],
         listNote: 'Fescue needs strong root development to handle seasonal changes.',
       },
       {
         heading: 'Soil Testing for Better Results',
-        body: `Soil testing helps identify what your lawn needs. Testing prevents over fertilizing and improves efficiency. It shows:`,
+        body: `Soil testing helps identify what nutrients may be deficient in your lawn. A soil test checks more than N-P-K. It checks the pH of the soil and all 16 nutrients (17 if one counts nickel, and 18 if one counts cobalt). Applying fertilizer without knowing the deficiencies can lead to additional problems, such as too much or too little fertilizer. The visual symptoms can be conflicting and add confusion about the right corrective action. Testing prevents over fertilizing and improves efficiency. It shows:`,
         list: ['Nutrient levels','Soil condition','Fertilizer requirements'],
       },
       {
@@ -786,7 +786,7 @@ const posts = {
     sections: [
       {
         heading: null,
-        body: `Healthy plants start with proper root zone pH. Blueberries, azaleas, camellias, and gardenias require acidic growing conditions to absorb nutrients properly. When these plants are grown in inert potting mixes such as coco coir, perlite, rockwool, or peat-lite blends, pH management becomes extremely important. These growing media provide excellent drainage but offer very little natural buffering capacity. Without proper pH control, plants may struggle to absorb nutrients even when fertilization programs are correct.`,
+        body: `Healthy plants start with proper root zone pH. Some common plants, such as blueberries, azaleas, camellias, and gardenias, require acidic growing conditions to absorb nutrients properly. When these plants are grown in inert potting mixes such as coco coir, perlite, rockwool, or peat-lite blends, pH management becomes extremely important. These growing media provide excellent drainage but offer very little natural buffering capacity. Buffering is the resistance to how quickly pH can change, up or down. This means adjustments need to be small, and the pH of the growing medium should be checked often. Without proper pH control, plants may struggle to absorb nutrients even when fertilization programs are correct. When the pH is higher, the nutrients in the growing medium are not accessible to the plant.`,
       },
       {
         heading: 'Why pH Matters in Inert Potting Mixes',
@@ -796,13 +796,13 @@ const posts = {
       },
       {
         heading: 'Chelated Nutrients and pH Control',
-        body: `Chelated nutrients help improve micronutrient availability, but they do not replace proper pH management.\n\nCommon chelates include:`,
-        list: ['EDDHA','DTPA','EDTA'],
+        body: `Chelated nutrients help improve micronutrient availability, but they do not replace proper pH management.\n\nCommon chelate types include:`,
+        list: ['EDDHA (used to produce chelated iron)','DTPA','EDTA'],
         listNote: 'Chelated iron can temporarily reduce deficiency symptoms, but high pH levels still limit the uptake of other nutrients such as phosphorus, manganese, and zinc. Maintaining proper pH remains the foundation of healthy plant growth.',
       },
       {
         heading: 'Methods for Lowering pH in Inert Growing Media',
-        body: `Several methods can help maintain proper pH levels in soilless growing systems.`,
+        body: `Several methods can help maintain proper pH levels in soilless growing systems.\n\nUse fertilizers (nutrients) that have been through the chelation process. These nutrients will be labeled on the container.`,
         subsections: [
           { sub:'Use Reverse Osmosis or Soft Water',    items:['Hard water often contains bicarbonates and calcium that naturally increase pH levels','Reverse osmosis water gives growers more control over nutrient management'] },
           { sub:'Add Acid to the Nutrient Solution',    items:['Phosphoric acid','Nitric acid','Citric acid','Acetic acid','Synthetic nutrient programs commonly use phosphoric or nitric acid, while organic growers may prefer citric or acetic acid for smaller adjustments'] },
