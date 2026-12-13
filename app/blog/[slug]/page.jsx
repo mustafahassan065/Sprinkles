@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { gardenPosts, RenderSection, FaqBlock } from './gardenPosts';
 
 const PHONE     = '(972) 755-9019';
 const PHONE_TEL = '9727559019';
@@ -7,7 +8,7 @@ const PHONE_TEL = '9727559019';
 /* ════════════════════════════════════════════════════════════
    ALL 13 BLOG POSTS, phone number added
 ════════════════════════════════════════════════════════════ */
-const posts = {
+const basePosts = {
 
   /* ── NEW BLOG 13 ── */
   'how-much-water-do-sprinklers-use': {
@@ -919,6 +920,9 @@ const posts = {
   },
 };
 
+/* New garden posts live in ./gardenPosts.jsx */
+const posts = { ...gardenPosts, ...basePosts };
+
 /* ════════════════════════════════
    METADATA
 ════════════════════════════════ */
@@ -951,45 +955,6 @@ export async function generateMetadata({ params }) {
 /* ════════════════════════════════
    RENDER HELPERS
 ════════════════════════════════ */
-function RenderSection({ sec }) {
-  return (
-    <div style={{ marginBottom:'28px' }}>
-      {sec.heading && (
-        <h2 style={{ fontFamily:'var(--serif)', fontSize:'clamp(22px,2.5vw,28px)', fontWeight:400, color:'var(--text)', margin:'36px 0 14px', lineHeight:1.2 }}>
-          {sec.heading}
-        </h2>
-      )}
-      {sec.body && sec.body.split('\n\n').map((para, i) => (
-        <p key={i} style={{ fontSize:'17px', color:'var(--text-muted)', lineHeight:1.80, marginBottom:'14px' }}>{para}</p>
-      ))}
-      {sec.list && (
-        <ul style={{ listStyle:'none', display:'flex', flexDirection:'column', gap:'9px', margin:'14px 0' }}>
-          {sec.list.map(item => (
-            <li key={item} style={{ display:'flex', gap:'10px', fontSize:'16px', color:'var(--text-muted)', alignItems:'flex-start' }}>
-              <span style={{ color:'var(--green)', fontWeight:700, flexShrink:0, marginTop:'2px' }}>✓</span> {item}
-            </li>
-          ))}
-        </ul>
-      )}
-      {sec.listNote && sec.listNote.split('\n\n').map((para, i) => (
-        <p key={i} style={{ fontSize:'16px', color:'var(--text-muted)', lineHeight:1.75, marginTop:'10px', marginBottom:'10px' }}>{para}</p>
-      ))}
-      {sec.subsections && sec.subsections.map(sub => (
-        <div key={sub.sub} style={{ marginTop:'18px', paddingLeft:'16px', borderLeft:'3px solid var(--green-light)' }}>
-          <h3 style={{ fontFamily:'var(--sans)', fontSize:'16px', fontWeight:700, color:'var(--green-dark)', marginBottom:'10px' }}>{sub.sub}</h3>
-          <ul style={{ listStyle:'none', display:'flex', flexDirection:'column', gap:'7px' }}>
-            {sub.items.map(item => (
-              <li key={item} style={{ display:'flex', gap:'10px', fontSize:'15px', color:'var(--text-muted)', alignItems:'flex-start' }}>
-                <span style={{ color:'var(--green)', fontWeight:700, flexShrink:0 }}>✓</span> {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 /* ════════════════════════════════
    PAGE
 ════════════════════════════════ */
@@ -1019,7 +984,7 @@ export default function BlogPostPage({ params }) {
     headline: post.title,
     description: post.excerpt,
     image: post.image,
-    datePublished: post.date,
+    datePublished: post.isoDate || post.date,
     mainEntityOfPage: `https://sprinklersandlawns.com/blog/${params.slug}`,
     author: { '@type': 'Person', name: 'Joe Davis' },
     publisher: { '@type': 'Organization', name: 'Sprinklers and Lawns' },
@@ -1028,6 +993,14 @@ export default function BlogPostPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+
+      {post.faq && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        }) }} />
+      )}
 
       {/* HERO */}
       <section style={{ position:'relative', height:'420px', overflow:'hidden', background:'#081a0a' }}>
@@ -1064,6 +1037,7 @@ export default function BlogPostPage({ params }) {
             {/* Article */}
             <article>
               {post.sections.map((sec, i) => <RenderSection key={i} sec={sec} />)}
+              {post.faq && <FaqBlock faq={post.faq} />}
 
               {/* Service Areas */}
               <div style={{ background:'var(--green-xlight)', border:'1px solid var(--green-light)', borderRadius:'var(--r-lg)', padding:'24px', marginTop:'36px', marginBottom:'28px' }}>
